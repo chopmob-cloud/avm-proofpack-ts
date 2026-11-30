@@ -75,3 +75,10 @@ and state-proof authentication are the next layer).
 ## Licence
 
 Apache-2.0.
+
+## Related
+
+<!-- related:begin -->
+- [`avm-proofpack`](https://github.com/chopmob-cloud/avm-proofpack): the Python reference this port is byte-for-byte compatible with
+- [`avm-mesh`](https://github.com/chopmob-cloud/avm-mesh): settlement receipts argued from Algorand and Voi state proofs
+<!-- related:end -->
